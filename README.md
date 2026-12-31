@@ -9,6 +9,7 @@ should work too, but are not tested.
 ## Install
 
 1. Open the link above on your phone, then open the downloaded file. Allow your browser to install apps if Android asks.
+   If Google Play Protect asks, tap **Scan app**, then **Install**.
 2. In Pill Island tap **Finish setup** and allow **Display over other apps**.
 3. Allow **Notification access** for music, messages and calls. If the switch is greyed out: App info → ⋮ → **Allow
    restricted settings**, then try again. Android does this to every app installed from a file.
