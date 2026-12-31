@@ -1,8 +1,21 @@
 # Pill Island
 
 A small live island around the camera of your Android phone: music, messages with reply, calls, timers, charging,
-Bluetooth and volume. Made for the Nothing Phone (3a); other phones with a camera hole at the top and Android 12 or newer
-should work too, but are not tested.
+Bluetooth and volume. Needs Android 12 or newer.
+
+## Phones
+
+The island is set to the exact camera position of these phones. The app recognises yours by itself; if it doesn't, choose
+it in **Appearance → Your phone**.
+
+- Nothing Phone (3a)
+- Samsung Galaxy S24 Ultra
+- Samsung Galaxy S21 Ultra
+- Redmi Note 12 Pro+ 5G
+
+Only the Nothing Phone (3a) was tried on the real phone. The other three use published measurements. If the island sits
+slightly off, move it with the **Position** sliders on the same screen. Other phones with a camera hole at the top should
+work too, but are not tested.
 
 ## [⬇ Download the newest version](https://github.com/AKA-04/pill-island/releases/latest/download/PillIsland.apk)
 
