@@ -30,13 +30,14 @@ work too, but are not tested.
 
 ## Updates
 
-The app checks this page twice a day and shows a notification when there is a new version. Tap it to download, then open
-the file. Your settings stay.
+The app checks this page when you open it and twice a day. When there is a new version you get a notification and a
+pop-up: press **Update**, and the app downloads it and opens Android's installer, where you confirm. The first time, Android
+asks you to allow Pill Island to install apps. Your settings stay. Versions before 1.2.3 still download through the browser.
 
 ## Privacy
 
-Messages, music and settings stay on your phone. The internet is used only to check this page for a new version. No
-analytics, no ads, no accessibility service, no root.
+Messages, music and settings stay on your phone. The internet is used only to check this page for a
+new version and to download it. No analytics, no ads, no accessibility service, no root.
 
 Some banking apps object to apps that draw over others or read notifications. The Quick Settings tile turns the island off.
 
